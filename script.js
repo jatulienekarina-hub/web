@@ -3,17 +3,22 @@ fetch('/content/home.json')
   .then(r => r.json())
   .then(c => {
     const set = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.textContent = val; };
+    // Tekstas su tuščiomis eilutėmis tarp pastraipų -> atskiri <p>
+    const setParas = (sel, val) => {
+      const el = document.querySelector(sel);
+      if (!el || !val) return;
+      el.replaceChildren(...val.split(/\n\s*\n/).map(t => t.trim()).filter(Boolean).map(t => {
+        const p = document.createElement('p'); p.textContent = t; return p;
+      }));
+    };
 
     // Hero
     set('.hero-title', c.hero_title);
-    set('[data-hero-text]', c.hero_text);
-    set('[data-hero-text2]', c.hero_text2);
+    setParas('[data-hero-text]', c.hero_text);
 
     // About
     set('[data-about-title]', c.about_title);
-    set('[data-about-p1]', c.about_p1);
-    set('[data-about-p2]', c.about_p2);
-    set('[data-about-p3]', c.about_p3);
+    setParas('[data-about-text]', c.about_text);
 
     // Method
     set('.method > .container > h2', c.method_title);

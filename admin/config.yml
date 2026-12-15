@@ -17,22 +17,19 @@ collections:
         format: json
         fields:
           - { label: "Antraštė (Hero)", name: "hero_title", widget: "string" }
-          - { label: "Hero — pagrindinis tekstas", name: "hero_text", widget: "text" }
-          - { label: "Hero — papildomas tekstas", name: "hero_text2", widget: "text" }
+          - { label: "Hero — prisistatymas (pastraipas atskirti tuščia eilute)", name: "hero_text", widget: "text" }
 
           - { label: "Apie mane — antraštė", name: "about_title", widget: "string" }
-          - { label: "Apie mane — 1 pastraipa", name: "about_p1", widget: "text" }
-          - { label: "Apie mane — 2 pastraipa", name: "about_p2", widget: "text" }
-          - { label: "Apie mane — 3 pastraipa", name: "about_p3", widget: "text" }
+          - { label: "Apie mane — tekstas (pastraipas atskirti tuščia eilute)", name: "about_text", widget: "text" }
 
-          - { label: "Metodas — antraštė", name: "method_title", widget: "string" }
-          - { label: "Metodas — įvadas", name: "method_intro", widget: "text" }
+          - { label: "Kaip dirbu — antraštė", name: "method_title", widget: "string" }
+          - { label: "Kaip dirbu — įvadas", name: "method_intro", widget: "text" }
           - { label: "Metodas — Psichika", name: "method_psyche", widget: "text" }
           - { label: "Metodas — Kūnas", name: "method_body", widget: "text" }
           - { label: "Metodas — Protas", name: "method_mind", widget: "text" }
           - { label: "PSY.20 aprašymas", name: "method_psy20", widget: "text" }
 
-          - { label: "Paslauga 1 — Psichosomatika", name: "s1", widget: "text" }
+          - { label: "Paslauga 1 — Psichosomatika ir kūno simptomai", name: "s1", widget: "text" }
           - { label: "Paslauga 2 — Santykiai", name: "s2", widget: "text" }
           - { label: "Paslauga 3 — Vaikiški simptomai", name: "s3", widget: "text" }
           - { label: "Paslauga 4 — Sudėtingos situacijos", name: "s4", widget: "text" }

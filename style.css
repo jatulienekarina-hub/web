@@ -192,6 +192,8 @@ section { padding: 5rem 0; }
 }
 
 .hero-text { color: var(--text-muted); font-size: 1rem; }
+.hero-text p { margin-bottom: 0.9rem; }
+.hero-text p:last-child { margin-bottom: 0; }
 
 .hero-content .btn { margin-top: 1.5rem; }
 
@@ -235,6 +237,7 @@ section { padding: 5rem 0; }
 .about-content h2 { color: var(--accent); margin-bottom: 1.5rem; }
 
 .about-content p { font-size: 0.97rem; color: var(--text); }
+.about-content .btn { margin-top: 1.25rem; }
 
 .about-cta-text {
   background: rgba(139,94,60,0.07);
@@ -299,7 +302,14 @@ section { padding: 5rem 0; }
 .why-me-content .section-label { color: var(--accent); }
 .why-me-content h2 { margin-bottom: 1rem; }
 
+.why-subtitle {
+  font-family: var(--font-serif);
+  color: var(--accent);
+  font-size: 1.15rem;
+  margin: 1.75rem 0 0.25rem;
+}
 .why-list { margin: 1.5rem 0 2rem; }
+.why-subtitle + .why-list { margin-top: 0.5rem; }
 .why-list li {
   padding: 0.6rem 0;
   padding-left: 1.5rem;
