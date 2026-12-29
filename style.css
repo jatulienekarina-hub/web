@@ -200,6 +200,7 @@ section { padding: 5rem 0; }
 .hero-image img {
   border-radius: 4px;
   object-fit: cover;
+  object-position: center 20%;
   max-height: 600px;
   width: 100%;
 }
