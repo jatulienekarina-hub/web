@@ -262,6 +262,12 @@ section { padding: 5rem 0; }
   gap: 1.5rem;
 }
 
+.testimonials-grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 960px;
+  margin: 0 auto;
+}
+
 .testimonial-card {
   background: var(--bg-3);
   border: 1px solid rgba(139,94,60,0.15);
