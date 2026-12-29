@@ -26,7 +26,6 @@ fetch('/content/home.json')
     set('[data-method-psyche]', c.method_psyche);
     set('[data-method-body]', c.method_body);
     set('[data-method-mind]', c.method_mind);
-    set('[data-method-psy20]', c.method_psy20);
 
     // Services
     set('[data-s1]', c.s1);

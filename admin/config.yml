@@ -27,7 +27,6 @@ collections:
           - { label: "Metodas — Psichika", name: "method_psyche", widget: "text" }
           - { label: "Metodas — Kūnas", name: "method_body", widget: "text" }
           - { label: "Metodas — Protas", name: "method_mind", widget: "text" }
-          - { label: "PSY.20 aprašymas", name: "method_psy20", widget: "text" }
 
           - { label: "Paslauga 1 — Psichosomatika ir kūno simptomai", name: "s1", widget: "text" }
           - { label: "Paslauga 2 — Santykiai", name: "s2", widget: "text" }
